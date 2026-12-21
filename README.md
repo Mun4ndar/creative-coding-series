@@ -4,7 +4,7 @@
 
 ## Golden Willow · Batanghari 🎆
 
-Kembang api emas menyala di langit Jambi dan terpantul di Sungai Batanghari. Ikuti kode Python di bawah animasi, lalu coba atur warna dan waktu ledakan sendiri.
+Ikuti kode Python di bawah animasi, lalu coba atur warna dan waktu ledakan sendiri.
 
 [**Coba di HP lewat Colab**](https://colab.research.google.com/github/Mun4ndar/creative-coding-series/blob/main/golden-willow-batanghari/Golden_Willow.ipynb) · [**Unduh ZIP kembang api**](https://github.com/Mun4ndar/creative-coding-series/raw/refs/heads/main/downloads/Golden_Willow_Batanghari.zip) · [Kode dan panduan](golden-willow-batanghari/)
 
