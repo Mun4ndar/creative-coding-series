@@ -1,0 +1,7 @@
+.build/
+__pycache__/
+*.py[cod]
+.venv/
+preview.png
+*.mp4
+*.wav
