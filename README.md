@@ -2,7 +2,7 @@
 
 *One Animation, Different Programming Languages.*
 
-## Episode 02 · Tree of Life 🎄
+##Tree of Life 🎄
 
 Satu benih jatuh di tengah salju. Akar bercahaya menjalar, cabang cemara tumbuh, dan bintang emas menyala di puncaknya. Di bawah animasi, kamu bisa mengikuti kode Python yang mengatur setiap adegan.
 
@@ -28,4 +28,4 @@ python preview.py
 
 Buka `preview.png` untuk melihat hasilnya. Untuk membuat video lengkap, [lanjutkan ke panduan FFmpeg dan audio](ep02-tree-of-life/README.md#render-video).
 
-> Selamat Natal. Semoga kasih Kristus menyertai kita semua.
+> Selamat Natal.
